@@ -26,7 +26,7 @@ The weapon is already in the game, but the shops do not offer it. This mod adds 
 | In the shop | 4 rounds for $20 |
 | Carry limit | 36 rounds: 12 in the magazine, 24 in reserve (the game allows only 12) |
 
-All of this can be changed, see [Settings](#settings).
+All of this can be changed, see [Settings](#-settings).
 
 ## <img src="docs/icons/screenshots.svg" alt="" width="22"> Screenshots
 
