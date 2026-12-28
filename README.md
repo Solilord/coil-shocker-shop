@@ -2,6 +2,8 @@
 
 # Coil Shocker Shop
 
+> **➡️ This mod has a successor: [Special Weapons Buyable](https://github.com/Solilord/special-weapons-buyable).** It sells the Coil Shocker and the Flare Gun and fixes ammo being lost after a full restart of the game. New versions appear only there. Remove `coil-shocker.asi` and `coil-shocker.ini` before you switch.
+
 **Buy the Coil Shocker (stun gun) natively in GTA VI's own gun shop menu, like any other weapon.** No trainer and no extra mod menu.
 
 The weapon is already in the game, but the shops do not offer it. This mod adds it to the original shop menu in offline story mode. The game itself handles the purchase, the money and the inventory.
