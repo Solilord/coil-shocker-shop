@@ -11,10 +11,18 @@ The weapon is already in the game, but the shops do not offer it. This mod adds 
 - **Native purchase:** uses the game's own shop menu, with its weapon picture, stats, price and check mark
 - Coil Shocker in the pistol section of the gun shop, $450
 - Check mark once you own the weapon or have it equipped
-- A new Coil Shocker comes with 12 rounds
-- Ammo in the shop: 4 rounds for $20
-- Carry up to 36 rounds (12 in the magazine, 24 in reserve) instead of 12
-- Prices, pack size and carry limit can be changed in two `.ini` files
+- Ammo for it in the shop's ammo section
+- One plugin file, one settings file
+
+### Ammo
+
+| | |
+|---|---|
+| With a new Coil Shocker | 12 rounds, one full magazine |
+| In the shop | 4 rounds for $20 |
+| Carry limit | 36 rounds: 12 in the magazine, 24 in reserve (the game allows only 12) |
+
+All of this can be changed, see [Settings](#settings).
 
 ## Screenshots
 
@@ -30,31 +38,42 @@ The screenshots show the German version of the game.
 
 ## Requirements
 
-- GTA VI **1.0.2.1** on PC, offline. On any other game build the plugins switch themselves off.
+- GTA VI **1.0.2.1** on PC, offline. On any other game build the plugin switches itself off.
 - [VISE](https://github.com/letilav0/VISE) on Windows. Tested with VISE **0.9.10** on Larp More Better 0.6.3 and Anachronic 1.0.3. Newer VISE versions and other runners are untested.
 
 ## Install
 
 1. Close the game.
-2. Copy everything from the `plugins` folder of the ZIP into VISE's `plugins` folder, next to your runner's `.exe`.
+2. Open the ZIP and copy `coil-shocker.asi` and `coil-shocker.ini` into VISE's **`plugins`** folder.
 3. Start the game and visit a gun shop.
 
-All four `.asi` files belong together:
+**`plugins`, not `mods`.** The right folder sits next to your runner's `.exe` and already contains files such as `vise-menu.asi`. With Larp More Better and Anachronic it is `bin\plugins`:
 
-| File | Purpose |
-|---|---|
-| `coil-shocker-native.asi` | puts the weapon into the shop and sets its price |
-| `coil-shocker-root.asi` | lets the shop sell it instead of showing "sold out" |
-| `coil-shocker-owned.asi` | shows the check mark once you own it |
-| `coil-shocker-ammo.asi` | sells ammo and raises the carry limit |
+```
+bin\
+  larp.exe
+  vise.ini
+  plugins\
+    vise-menu.asi
+    coil-shocker.asi   <- here
+    coil-shocker.ini   <- here
+```
+
+The `mods` folder belongs to other loaders. VISE does not load plugins from there.
+
+To check it, open `vise.log` next to the `.exe` after the game has started. It should say `loaded plugin 'coil-shocker.asi'`.
 
 ## Settings
 
-`coil-shocker-native.ini`: `price`, the weapon's price.
+Open `coil-shocker.ini` with a text editor and restart the game after a change.
 
-`coil-shocker-ammo.ini`: `pack` (rounds per pack, 1-12; a new weapon comes with three packs), `price` (per pack), `max` (most rounds you can carry, 12-999), `name` (shop name of the ammo, used only if the game has none).
-
-Restart the game after a change.
+| Section | Setting | Default | Meaning |
+|---|---|---|---|
+| `[shop]` | `price` | 450 | price of the Coil Shocker |
+| `[ammo]` | `pack` | 4 | rounds per pack, 1-12. A new Coil Shocker comes with three packs |
+| `[ammo]` | `price` | 20 | price per pack |
+| `[ammo]` | `max` | 36 | most rounds you can carry, magazine included, 12-999 |
+| `[ammo]` | `name` | Coil Shocker Cartridges | name of the ammo in the shop, used only if the game has none |
 
 ## Known limits
 
@@ -65,7 +84,7 @@ Restart the game after a change.
 
 ## Uninstall
 
-Close the game and delete the `coil-shocker-*` files from the `plugins` folder. The mod does not edit save files itself. The game does save the weapon and ammo you bought; how a save with them behaves without the mod is untested.
+Close the game and delete `coil-shocker.asi` and `coil-shocker.ini` from the `plugins` folder. The mod does not edit save files itself. The game does save the weapon and ammo you bought; how a save with them behaves without the mod is untested.
 
 ## Problems
 
@@ -73,9 +92,18 @@ Look for lines with `[Coil` in `vise.log` and include them in your report, along
 
 ## Build
 
-Run `build.cmd` with Visual Studio 2022 (C++ x64 tools). The result is in `build\`.
-`tests/run.sh` runs offline tests on Linux or WSL with g++. The native shop plugin has no offline test.
-The released `coil-shocker-root.asi` was built with MinGW-w64, the other three with Visual Studio 2022.
+Run `build.cmd` with Visual Studio 2022 (C++ x64 tools). The result is in `build\`. `build.cmd test` also builds and runs the Windows test of the finished plugin.
+
+`src/coil_shocker.cpp` joins the four parts into one plugin:
+
+| Part | Purpose |
+|---|---|
+| `coil_shocker_native.cpp` | puts the weapon into the shop and sets its price |
+| `coil_shocker_root.cpp` | lets the shop sell it instead of showing "sold out" |
+| `coil_shocker_owned.cpp` | shows the check mark once you own it |
+| `coil_shocker_ammo.cpp` | sells ammo and raises the carry limit |
+
+`tests/run.sh` runs offline tests of root, owned and ammo on Linux or WSL with g++. The native part has no detailed offline test.
 
 ## License
 

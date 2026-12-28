@@ -9,4 +9,4 @@ First public version.
 - Ammo in the shop, carry limit 36
 - Customization menu closed for the Coil Shocker only
 
-Contains native 0.3.0, root 0.1.0, owned 0.1.0, ammo 0.3.2.
+One plugin, `coil-shocker.asi`, made of the parts native 0.3.0, root 0.1.0, owned 0.1.0 and ammo 0.3.2.
