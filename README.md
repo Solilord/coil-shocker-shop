@@ -13,6 +13,18 @@ The weapon is already in the game, but the shops do not offer it. This mod adds 
 - Carry up to 36 rounds (12 in the magazine, 24 in reserve) instead of 12
 - Prices, pack size and carry limit can be changed in two `.ini` files
 
+## Screenshots
+
+| Gun shop | Weapon stats |
+|---|---|
+| ![Coil Shocker in the gun shop for $450](docs/images/shop.png) | ![Damage, accuracy, handling and range of the Coil Shocker](docs/images/stats.png) |
+
+| Weapon wheel, 12 + 24 rounds | Shop tile |
+|---|---|
+| ![Coil Shocker in the weapon wheel with 12 rounds loaded and 24 in reserve](docs/images/weapon-wheel.webp) | ![Coil Shocker tile in the shop menu](docs/images/icon.png) |
+
+The screenshots show the German version of the game.
+
 ## Requirements
 
 - GTA VI **1.0.2.1** on PC, offline. On any other game build the plugins switch themselves off.
