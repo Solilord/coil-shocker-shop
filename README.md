@@ -20,9 +20,9 @@ The weapon is already in the game, but the shops do not offer it. This mod adds 
 |---|---|
 | ![Coil Shocker in the gun shop for $450](docs/images/shop.png) | ![Damage, accuracy, handling and range of the Coil Shocker](docs/images/stats.png) |
 
-| Weapon wheel, 12 + 24 rounds | Shop tile |
-|---|---|
-| ![Coil Shocker in the weapon wheel with 12 rounds loaded and 24 in reserve](docs/images/weapon-wheel.webp) | ![Coil Shocker tile in the shop menu](docs/images/icon.png) |
+| Weapon wheel, 12 + 24 rounds | Shop tile | Already owned |
+|---|---|---|
+| ![Coil Shocker in the weapon wheel with 12 rounds loaded and 24 in reserve](docs/images/weapon-wheel.webp) | ![Coil Shocker tile in the shop menu](docs/images/icon.png) | ![Coil Shocker tile with a check mark once you own it](docs/images/owned.png) |
 
 The screenshots show the German version of the game.
 
