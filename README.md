@@ -1,14 +1,16 @@
 # Coil Shocker Shop
 
-Makes the **Coil Shocker** (stun gun) buyable in the gun shops of GTA VI, offline story mode.
-The weapon is already in the game, but the shops do not offer it. This mod adds it to the normal shop menu; the game itself handles the purchase, the money and the inventory.
+**Buy the Coil Shocker (stun gun) natively in GTA VI's own gun shop menu, like any other weapon.** No trainer and no extra mod menu.
+
+The weapon is already in the game, but the shops do not offer it. This mod adds it to the original shop menu in offline story mode. The game itself handles the purchase, the money and the inventory.
 
 > **Beta 0.9.0.** Unofficial fan project, not affiliated with or endorsed by Rockstar Games or Take-Two. Contains no game files. Back up your saves first.
 
 ## Features
 
+- **Native purchase:** uses the game's own shop menu, with its weapon picture, stats, price and check mark
 - Coil Shocker in the pistol section of the gun shop, $450
-- Check mark for a weapon you own or have equipped
+- Check mark once you own the weapon or have it equipped
 - A new Coil Shocker comes with 12 rounds
 - Ammo in the shop: 4 rounds for $20
 - Carry up to 36 rounds (12 in the magazine, 24 in reserve) instead of 12
