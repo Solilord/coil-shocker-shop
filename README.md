@@ -4,6 +4,8 @@
 
 The weapon is already in the game, but the shops do not offer it. This mod adds it to the original shop menu in offline story mode. The game itself handles the purchase, the money and the inventory.
 
+> **⚠️ Requires [VISE](https://github.com/letilav0/VISE) (VI Script Extender).** Install VISE first. Without it this mod does nothing.
+
 > **Beta 0.9.0.** Unofficial fan project, not affiliated with or endorsed by Rockstar Games or Take-Two. Contains no game files. Back up your saves first.
 
 ## Features
@@ -39,13 +41,14 @@ The screenshots show the German version of the game.
 ## Requirements
 
 - GTA VI **1.0.2.1** on PC, offline. On any other game build the plugin switches itself off.
-- [VISE](https://github.com/letilav0/VISE) on Windows. Tested with VISE **0.9.10** on Larp More Better 0.6.3 and Anachronic 1.0.3. Newer VISE versions and other runners are untested.
+- **[VISE](https://github.com/letilav0/VISE) on Windows, required.** It loads the mod and has to work before you install it. Some runners already include it. Tested with VISE **0.9.10** on Larp More Better 0.6.3 and Anachronic 1.0.3. Newer VISE versions and other runners are untested.
 
 ## Install
 
-1. Close the game.
-2. Open the ZIP and copy `coil-shocker.asi` and `coil-shocker.ini` into VISE's **`plugins`** folder.
-3. Start the game and visit a gun shop.
+1. Install [VISE](https://github.com/letilav0/VISE) if your runner does not include it. Start the game once: a `vise.log` next to your runner's `.exe` shows that it works.
+2. Close the game.
+3. Open the ZIP and copy `coil-shocker.asi` and `coil-shocker.ini` into VISE's **`plugins`** folder.
+4. Start the game and visit a gun shop.
 
 **`plugins`, not `mods`.** The right folder sits next to your runner's `.exe` and already contains files such as `vise-menu.asi`. With Larp More Better and Anachronic it is `bin\plugins`:
 
