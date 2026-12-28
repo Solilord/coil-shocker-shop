@@ -1,12 +1,12 @@
-// Coil Shocker Ammo v0.3.1 - companion of coil-shocker-native v0.3.0 and coil-shocker-root v0.1.0.
+// Coil Shocker Ammo v0.3.2 - companion of coil-shocker-native v0.3.0 and coil-shocker-root v0.1.0.
 //
 // The Coil Shocker's ammo item exists in the game (ammo_special_stun, carry limit 12) but has no
 // acquire costs and is in no shop. When a gun shop sells a weapon, shared func_796054 adds
 // 3 * (pack size of the ammo's shop price); without a price that is 0, hence "0/0".
 //
 // This plugin gives the ammo the same two cost entries revolver ammo has (free 3B79583B and shop
-// C96FEC6B, pack 4) and lists it beside revolver ammo in the gun shop. The game then adds 3 packs
-// = 12 to a new Coil Shocker and sells refills itself. No save file is touched.
+// C96FEC6B, pack 4) and lists it beside revolver ammo in the gun shop. The game then adds ammo
+// to a new Coil Shocker and sells refills itself. No save file is touched.
 //
 // v0.2.0: the carry limit is one number in the ammo's item record (slot B0117842, stock value 12).
 // The game and the shop read it live, so it is raised there (ini: max, default 36).
@@ -15,7 +15,10 @@
 // no parts, so that page is empty; the row now names none and the shop does not open it.
 //
 // v0.3.1: this plugin never gives ammo itself. Its old fallback could not tell a purchase from a
-// loaded save. The 12 rounds of a new weapon come from the shop alone.
+// loaded save. The ammo of a new weapon comes from the shop alone.
+//
+// v0.3.2: the shop asks for 3 * (shop pack) = 12 at the free cost, and amounts count in packs of that
+// cost: 12 * 4 = 48, cut to the carry limit, so a new Coil Shocker came with 36. The free pack is now 1.
 #ifdef _WIN32
 #define WIN32_LEAN_AND_MEAN
 #include <windows.h>
@@ -195,7 +198,8 @@ int addCosts() {
     const uintptr_t pv = gameAlloc(sizeof(v)), pc = gameAlloc(sizeof(cur));
     if (!pv || !pc) { refuse("game allocator not available"); return -1; }
     cur.amount = price;
-    v[0].pack = v[1].pack = pack;
+    v[0].pack = 1;  // the shop's gift is counted in these
+    v[1].pack = pack;
     v[1].currencies.ptr = pc;
     v[1].currencies.count = v[1].currencies.cap = 1;
     Cost mine = t;
@@ -456,7 +460,7 @@ VISE_PLUGIN_ENTRY(const vise_host_api_v1* host, vise_plugin_info_v1* info) {
     info->abi_major = 1;
     info->abi_minor = 2;
     info->name = sv("Coil Shocker Ammo");
-    info->version = sv("0.3.1");
+    info->version = sv("0.3.2");
     info->author = sv("Local mod");
 #ifdef _WIN32
     HMODULE self = nullptr;
@@ -477,7 +481,7 @@ VISE_PLUGIN_ENTRY(const vise_host_api_v1* host, vise_plugin_info_v1* info) {
         }
     }
 #endif
-    log(VISE_LOG_INFO, "loaded v0.3.1, pack %u for $%u, carry limit %u", pack, price, maxAmmo);
+    log(VISE_LOG_INFO, "loaded v0.3.2, pack %u for $%u, carry limit %u", pack, price, maxAmmo);
     return host->register_tick(host->ctx, tick, nullptr, &tickHandle);
 }
 VISE_PLUGIN_SHUTDOWN(const vise_host_api_v1* host) {

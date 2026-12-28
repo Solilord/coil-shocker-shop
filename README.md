@@ -9,6 +9,7 @@ The weapon is already in the game, but the shops do not offer it. This mod adds 
 
 - Coil Shocker in the pistol section of the gun shop, $450
 - Check mark for a weapon you own or have equipped
+- A new Coil Shocker comes with 12 rounds
 - Ammo in the shop: 4 rounds for $20
 - Carry up to 36 rounds (12 in the magazine, 24 in reserve) instead of 12
 - Prices, pack size and carry limit can be changed in two `.ini` files
@@ -49,14 +50,13 @@ All four `.asi` files belong together:
 
 `coil-shocker-native.ini`: `price`, the weapon's price.
 
-`coil-shocker-ammo.ini`: `pack` (rounds per pack, 1-12), `price` (per pack), `max` (most rounds you can carry, 12-999), `name` (shop name of the ammo, used only if the game has none).
+`coil-shocker-ammo.ini`: `pack` (rounds per pack, 1-12; a new weapon comes with three packs), `price` (per pack), `max` (most rounds you can carry, 12-999), `name` (shop name of the ammo, used only if the game has none).
 
 Restart the game after a change.
 
 ## Known limits
 
 - The Coil Shocker cannot be customized. The game has no parts for it, so the customization menu stays closed.
-- A new Coil Shocker is meant to come with 12 rounds from the shop. This is not confirmed in the game yet. If yours is empty, buy ammo.
 - Not every gun shop has been tested.
 - A short stutter can occur while the game loads.
 - Put away the Coil Shocker and the shop may offer it again. Do not pay twice.

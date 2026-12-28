@@ -74,7 +74,7 @@ int main(){
  img=(uint8_t*)mmap(0,kImageSize,PROT_READ|PROT_WRITE|PROT_EXEC,MAP_PRIVATE|MAP_ANONYMOUS|MAP_NORESERVE,-1,0);
  G=G_{};start();Header before;memcpy(&before,(void*)(G.costDb+0x30),16);t(2);
  int at=0;Cost*c=cost(STUN,&at);C(c&&c->variants.count==2);auto v=(Variant*)c->variants.ptr;
- C(v[0].id==kCostFree&&v[0].pack==4&&!v[0].currencies.count&&v[1].id==kCostShop&&v[1].pack==4&&v[1].kind==0x537EE473);
+ C(v[0].id==kCostFree&&v[0].pack==1&&!v[0].currencies.count&&v[1].id==kCostShop&&v[1].pack==4&&v[1].kind==0x537EE473);
  auto cu=(Currency*)v[1].currencies.ptr;C(cu->id==kCash&&cu->amount==20);
  Header h;memcpy(&h,(void*)(G.costDb+0x30),16);C(h.count==before.count+1&&h.rest==0x1234);auto r=(Cost*)h.ptr,o=(Cost*)before.ptr;
  for(int i=0;i<before.count;i++)C(!memcmp(o+i,r+i+(i>=at),sizeof(Cost)));for(int i=1;i<h.count;i++)C(r[i-1].key<r[i].key);
