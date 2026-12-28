@@ -1,4 +1,4 @@
-<img src="docs/icons/logo.svg" alt="" width="96" align="right">
+<img src="docs/icons/logo.svg" alt="" width="80">
 
 # Coil Shocker Shop
 
