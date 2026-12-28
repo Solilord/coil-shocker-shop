@@ -28,7 +28,7 @@ The screenshots show the German version of the game.
 ## Requirements
 
 - GTA VI **1.0.2.1** on PC, offline. On any other game build the plugins switch themselves off.
-- [VISE](https://github.com/letilav0/VISE) on Windows. Tested with VISE **0.9.10** on Larp More Better 0.6.3. Newer VISE versions and other runners are untested.
+- [VISE](https://github.com/letilav0/VISE) on Windows. Tested with VISE **0.9.10** on Larp More Better 0.6.3 and Anachronic 1.0.3. Newer VISE versions and other runners are untested.
 
 ## Install
 
