@@ -1,0 +1,11 @@
+# Changelog
+
+## 0.9.0 (beta)
+
+First public version.
+
+- Coil Shocker buyable in the gun shop, with check mark when owned
+- Ammo in the shop, carry limit 36
+- Customization menu closed for the Coil Shocker only
+
+Contains native 0.3.0, root 0.1.0, owned 0.1.0, ammo 0.3.1.
