@@ -1,3 +1,5 @@
+<img src="docs/icons/logo.svg" alt="" width="96" align="right">
+
 # Coil Shocker Shop
 
 **Buy the Coil Shocker (stun gun) natively in GTA VI's own gun shop menu, like any other weapon.** No trainer and no extra mod menu.
@@ -8,7 +10,7 @@ The weapon is already in the game, but the shops do not offer it. This mod adds 
 
 > **Beta 0.9.0.** Unofficial fan project, not affiliated with or endorsed by Rockstar Games or Take-Two. Contains no game files. Back up your saves first.
 
-## Features
+## <img src="docs/icons/features.svg" alt="" width="22"> Features
 
 - **Native purchase:** uses the game's own shop menu, with its weapon picture, stats, price and check mark
 - Coil Shocker in the pistol section of the gun shop, $450
@@ -26,7 +28,7 @@ The weapon is already in the game, but the shops do not offer it. This mod adds 
 
 All of this can be changed, see [Settings](#settings).
 
-## Screenshots
+## <img src="docs/icons/screenshots.svg" alt="" width="22"> Screenshots
 
 | Gun shop | Weapon stats |
 |---|---|
@@ -38,12 +40,12 @@ All of this can be changed, see [Settings](#settings).
 
 The screenshots show the German version of the game.
 
-## Requirements
+## <img src="docs/icons/requirements.svg" alt="" width="22"> Requirements
 
 - GTA VI **1.0.2.1** on PC, offline. On any other game build the plugin switches itself off.
 - **[VISE](https://github.com/letilav0/VISE) on Windows, required.** It loads the mod and has to work before you install it. Some runners already include it. Tested with VISE **0.9.10** on Anachronic 1.0.3. Newer VISE versions and other runners are untested.
 
-## Install
+## <img src="docs/icons/install.svg" alt="" width="22"> Install
 
 1. Install [VISE](https://github.com/letilav0/VISE) if your runner does not include it. Start the game once: a `vise.log` next to your runner's `.exe` shows that it works.
 2. Close the game.
@@ -66,7 +68,7 @@ The `mods` folder belongs to other loaders. VISE does not load plugins from ther
 
 To check it, open `vise.log` next to the `.exe` after the game has started. It should say `loaded plugin 'coil-shocker.asi'`.
 
-## Settings
+## <img src="docs/icons/settings.svg" alt="" width="22"> Settings
 
 Open `coil-shocker.ini` with a text editor and restart the game after a change.
 
@@ -78,22 +80,22 @@ Open `coil-shocker.ini` with a text editor and restart the game after a change.
 | `[ammo]` | `max` | 36 | most rounds you can carry, magazine included, 12-999 |
 | `[ammo]` | `name` | Coil Shocker Cartridges | name of the ammo in the shop, used only if the game has none |
 
-## Known limits
+## <img src="docs/icons/limits.svg" alt="" width="22"> Known limits
 
 - The Coil Shocker cannot be customized. The game has no parts for it, so the customization menu stays closed.
 - Not every gun shop has been tested.
 - A short stutter can occur while the game loads.
 - Put away the Coil Shocker and the shop may offer it again. Do not pay twice.
 
-## Uninstall
+## <img src="docs/icons/uninstall.svg" alt="" width="22"> Uninstall
 
 Close the game and delete `coil-shocker.asi` and `coil-shocker.ini` from the `plugins` folder. The mod does not edit save files itself. The game does save the weapon and ammo you bought; how a save with them behaves without the mod is untested.
 
-## Problems
+## <img src="docs/icons/problems.svg" alt="" width="22"> Problems
 
 Look for lines with `[Coil` in `vise.log` and include them in your report, along with your VISE version and runner. Check the log for personal paths before you post it.
 
-## Build
+## <img src="docs/icons/build.svg" alt="" width="22"> Build
 
 Run `build.cmd` with Visual Studio 2022 (C++ x64 tools). The result is in `build\`. `build.cmd test` also builds and runs the Windows test of the finished plugin.
 
@@ -107,6 +109,12 @@ Run `build.cmd` with Visual Studio 2022 (C++ x64 tools). The result is in `build
 | `coil_shocker_ammo.cpp` | sells ammo and raises the carry limit |
 
 `tests/run.sh` runs offline tests of root, owned and ammo on Linux or WSL with g++. The native part has no detailed offline test.
+
+## <img src="docs/icons/support.svg" alt="" width="22"> Support
+
+The mod is free. If you like it, you can buy me a coffee:
+
+[![Support me on Ko-fi](docs/icons/ko-fi.svg)](https://ko-fi.com/solilord)
 
 ## License
 
