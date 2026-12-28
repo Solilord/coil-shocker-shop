@@ -1,8 +1,21 @@
+<a href="https://github.com/Solilord/special-weapons-buyable"><img src="docs/images/successor.svg" alt="This mod has been replaced by Special Weapons Buyable. Get the new version." width="100%"></a>
+
+> [!CAUTION]
+> ## Do not install this version anymore
+> **Use [Special Weapons Buyable](https://github.com/Solilord/special-weapons-buyable) instead.** New versions appear only there.
+>
+> - Sells the Coil Shocker **and the Flare Gun**
+> - Fixes **ammo being lost** after a full restart of the game
+>
+> **Switching?** Delete `coil-shocker.asi` and `coil-shocker.ini` first, then install the new mod.
+>
+> ### [➡️ Download Special Weapons Buyable](https://github.com/Solilord/special-weapons-buyable/releases/latest)
+
+---
+
 <img src="docs/icons/logo.svg" alt="" width="80">
 
 # Coil Shocker Shop
-
-> **➡️ This mod has a successor: [Special Weapons Buyable](https://github.com/Solilord/special-weapons-buyable).** It sells the Coil Shocker and the Flare Gun and fixes ammo being lost after a full restart of the game. New versions appear only there. Remove `coil-shocker.asi` and `coil-shocker.ini` before you switch.
 
 **Buy the Coil Shocker (stun gun) natively in GTA VI's own gun shop menu, like any other weapon.** No trainer and no extra mod menu.
 
